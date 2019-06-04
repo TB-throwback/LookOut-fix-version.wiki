@@ -3,4 +3,4 @@
 2. I can't open one specific email
    - There are known issues with decoding some files, this potentially is caused by an empty UID's in calendar files however further investigation is required. Manually decoding with another tool such as [tnef](https://linux.die.net/man/1/tnef) available on linux or on windows through [Cygwin](https://cygwin.com)
 3. Are there any known incomparable plugins?
-   - Lookout is known to be incompatable with Thunderbird [conversations](https://addons.thunderbird.net/en-US/thunderbird/addon/gmail-conversation-view/)
+   - Lookout is known to be incompatible with Thunderbird [conversations](https://addons.thunderbird.net/en-US/thunderbird/addon/gmail-conversation-view/)
