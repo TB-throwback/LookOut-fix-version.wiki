@@ -2,7 +2,7 @@ Lookout isn't bullet-proof, sometimes you might need to try another application 
 
 **The following list is not an endorsement of the software**
 
-**use at your own risk**
+**Use at your own risk**
 
 | OS | Licence | Name | Website | Releases |
 | ---|---------|------|---------|----------|
