@@ -9,3 +9,9 @@
    - Full lightning integration is currently missing i.e. accept/decline/tentative buttons see: [#46](https://github.com/TB-throwback/LookOut-fix-version/issues/46)
 5. Why is the winmail.dat file in the attachments pane?
    - The winmail.dat is available to store in case there are decoding issues and you wish to download and store the original data file. As of the 1.3.00 Beta release this will be optional.
+
+# Known issues
+
+1. Lookout currently doesn't work when opening email in a new window.
+2. Lightning's Accept/Decline buttons are not displayed when an event invite is present. Open the `.ics` file directly to add to your calendar.
+3. Lookout doesn't work with encrypted emails
