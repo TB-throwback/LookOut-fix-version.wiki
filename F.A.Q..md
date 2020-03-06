@@ -12,6 +12,8 @@
 
 # Known issues
 
+These are some known, long term hard to fix issues.
+
 1. Lookout currently doesn't work when opening email in a new window.
 2. Lightning's Accept/Decline buttons are not displayed when an event invite is present. Open the `.ics` file directly to add to your calendar.
-3. Lookout doesn't work with encrypted emails
+3. Lookout doesn't work with encrypted emails.
